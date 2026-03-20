@@ -2,7 +2,7 @@
 A simple custom middleware with express.js
 
 ## Usage
-Fetch to `/api/protected` with `"is_acceptable": true` header, otherwise, the request is rejected.
+Fetch to `/protected` with `"is_acceptable": true` header, otherwise, the request is rejected.
 
 ## To run this project:
 1. Clone this repository `git clone https://github.com/khianvictorycalderon/express-js-custom-middleware.git`
